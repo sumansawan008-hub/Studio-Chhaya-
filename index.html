@@ -15,6 +15,15 @@ header{position:sticky;top:0;z-index:5;background:#101014eF;backdrop-filter:blur
 .promo{padding:54px 0;background:radial-gradient(circle at 12% 20%,#1749a8 0,transparent 34%),radial-gradient(circle at 90% 85%,#7b174f 0,transparent 30%),#080b24}
 .promo-card{position:relative;overflow:hidden;border:3px solid #f4c52f;border-radius:18px;padding:clamp(24px,5vw,56px);text-align:center;background:linear-gradient(125deg,rgba(4,12,50,.96),rgba(12,23,91,.91) 55%,rgba(44,7,54,.94)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80') center/cover;box-shadow:0 18px 55px #0008}
 .promo-kicker{color:#ffe34c;font-weight:900;letter-spacing:.13em;text-transform:uppercase}.promo-card h2{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.02;margin:12px 0;color:#fff;text-shadow:0 4px 0 #a51b12,0 8px 20px #000}.promo-card h2 span{color:#ffe42d}.promo-ribbon{display:inline-block;background:#c91d20;color:white;font-weight:900;font-size:clamp(1rem,2.5vw,1.5rem);padding:8px 25px;transform:skew(-4deg);margin:10px 0 18px}.promo-services{font-size:clamp(1.15rem,3vw,2rem);font-weight:900;color:#ffe42d;text-shadow:0 3px 8px #000}.promo-sub{color:#fff;font-size:1.05rem}.promo-contact{display:inline-block;background:#f5d51b;color:#111;padding:13px 24px;border-radius:50px;font-size:clamp(1.5rem,4vw,2.6rem);font-weight:1000;margin:18px 0 8px;box-shadow:0 5px 0 #b51d18}.promo-name{color:#fff;font-weight:800;font-size:1.2rem}.promo-offer{margin:20px auto 0;max-width:700px;border-top:1px solid #ffffff55;padding-top:18px;color:#fff;font-weight:800;font-size:clamp(1.05rem,2.5vw,1.5rem)}.promo-offer span{color:#ffe42d}
+
+.booking{max-width:760px;margin:34px auto 28px;padding:clamp(20px,4vw,34px);background:#19191f;border:1px solid var(--line);border-radius:10px;text-align:left}
+.booking h3{font-size:1.5rem;margin:0 0 8px}.booking .hint{color:var(--muted);margin:0 0 22px}
+.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.booking label{display:block;font-size:.9rem;font-weight:700;margin-bottom:6px;color:#f6f2eb}
+.booking input,.booking textarea,.booking select{width:100%;padding:13px 14px;border:1px solid #ffffff30;border-radius:5px;background:#101014;color:#fff;font:inherit;min-height:48px}
+.booking textarea{min-height:110px;resize:vertical}.booking .full{grid-column:1/-1}.booking button{border:0;cursor:pointer;font:inherit;margin-top:18px}
+.booking input:focus,.booking textarea:focus,.booking select:focus{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:620px){.booking-grid{grid-template-columns:1fr}.booking .full{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -44,7 +53,23 @@ header{position:sticky;top:0;z-index:5;background:#101014eF;backdrop-filter:blur
 </div></div></section>
 <section class="section" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected categories</div><h2>क्रिएटिव काम की झलक</h2></div><p>हर प्रोजेक्ट में बारीकी, क्रिएटिविटी और आपकी पसंद का ध्यान।</p></div><div class="work"><div class="tile"><h3>Wedding Moments</h3><p>शादी, मैरेज एक्शन और यादगार पलों की फोटोग्राफी</p></div><div class="tile"><h3>Camera & Cinematic Films</h3><p>कैमरा शूट, सिनेमैटिक वीडियो और एडिटिंग</p></div><div class="tile"><h3>Visual Identity</h3><p>ग्राफिक्स और डिजाइन</p></div><div class="tile"><h3>Digital Support</h3><p>कंप्यूटर एवं डिजिटल सेवाएँ</p></div></div></div></section>
 <section class="section about" id="about"><div class="wrap about-inner"><div><div class="eyebrow">About Studio Chhaya</div><h2>आपका आइडिया,<br>हमारी क्रिएटिविटी।</h2><p>Studio Chhaya का उद्देश्य है अच्छी क्वालिटी का क्रिएटिव काम और उपयोगी डिजिटल सेवाएँ एक ही जगह उपलब्ध कराना। हम आपकी ज़रूरत समझकर काम को बेहतर तरीके से पूरा करने पर ध्यान देते हैं।</p></div><div class="quote">“अच्छी तस्वीर सिर्फ पल को नहीं, उस पल के एहसास को भी सहेजती है।”</div></div></section>
-<section class="section contact" id="contact"><div class="wrap"><div class="eyebrow">Let's create together</div><h2>आपका अगला प्रोजेक्ट तैयार है?</h2><p>फोटोग्राफी, वीडियो शूट, डिजाइन या कंप्यूटर सर्विस के लिए Studio Chhaya से संपर्क करें।</p><a class="btn" href="tel:+917549368708">☎ 7549368708 पर कॉल करें</a>
+<section class="section contact" id="contact"><div class="wrap"><div class="eyebrow">Let's create together</div><h2>आपका अगला प्रोजेक्ट तैयार है?</h2><p>फोटोग्राफी, वीडियो शूट, डिजाइन या कंप्यूटर सर्विस के लिए Studio Chhaya से संपर्क करें।</p>
+<form class="booking" id="booking-form">
+<h3>बुकिंग की जानकारी भरें</h3>
+<p class="hint">जानकारी भरकर “बुकिंग रिक्वेस्ट ईमेल करें” दबाएँ। आपके ईमेल ऐप में तैयार मैसेज खुलेगा। उसे Send करना न भूलें।</p>
+<div class="booking-grid">
+<div><label for="book-name">आपका पूरा नाम *</label><input id="book-name" name="name" required autocomplete="name" placeholder="अपना नाम लिखें"></div>
+<div><label for="book-phone">मोबाइल नंबर *</label><input id="book-phone" name="phone" required type="tel" autocomplete="tel" placeholder="मोबाइल नंबर"></div>
+<div><label for="book-event">किस कार्यक्रम की बुकिंग है? *</label><select id="book-event" name="event" required><option value="">कार्यक्रम चुनें</option><option>शादी / मैरेज</option><option>तिलक / छेका</option><option>जन्मदिन</option><option>अन्य कार्यक्रम</option></select></div>
+<div><label for="book-date">कार्यक्रम की तारीख *</label><input id="book-date" name="date" required type="date"></div>
+<div class="full"><label for="book-address">पूरा पता / कार्यक्रम स्थल *</label><input id="book-address" name="address" required autocomplete="street-address" placeholder="गाँव, पोस्ट, थाना, जिला और कार्यक्रम स्थल"></div>
+<div><label for="book-service">कौन-सी सेवा चाहिए?</label><select id="book-service" name="service"><option>फोटोग्राफी और वीडियोग्राफी</option><option>केवल फोटोग्राफी</option><option>केवल वीडियोग्राफी</option><option>सिनेमैटिक वीडियो / एल्बम</option><option>अन्य</option></select></div>
+<div><label for="book-time">कार्यक्रम का समय</label><input id="book-time" name="time" placeholder="जैसे शाम 7 बजे"></div>
+<div class="full"><label for="book-details">अन्य जानकारी</label><textarea id="book-details" name="details" placeholder="कितने दिन का कार्यक्रम है या कोई खास जरूरत हो तो लिखें"></textarea></div>
+</div>
+<button class="btn" type="submit">बुकिंग रिक्वेस्ट ईमेल करें</button>
+</form>
+<a class="btn" href="tel:+917549368708">☎ 7549368708 पर कॉल करें</a>
 <div class="actions" style="justify-content:center;margin-top:16px">
 <a class="btn outline" href="https://wa.me/917549368708">WhatsApp करें</a>
 <a class="btn outline" href="mailto:ysawan05@gmail.com">ईमेल भेजें</a>
@@ -52,5 +77,25 @@ header{position:sticky;top:0;z-index:5;background:#101014eF;backdrop-filter:blur
 <div class="contact-note">ईमेल: <a href="mailto:ysawan05@gmail.com">ysawan05@gmail.com</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> Studio Chhaya. All rights reserved.</span><span>Made with creativity & care.</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('booking-form').addEventListener('submit',function(e){
+ e.preventDefault();
+ const d=new FormData(this);
+ const subject='Studio Chhaya Booking Request - '+d.get('name');
+ const body=[
+ 'नई बुकिंग रिक्वेस्ट - Studio Chhaya','',
+ 'नाम: '+d.get('name'),
+ 'मोबाइल नंबर: '+d.get('phone'),
+ 'कार्यक्रम: '+d.get('event'),
+ 'कार्यक्रम की तारीख: '+d.get('date'),
+ 'पता / कार्यक्रम स्थल: '+d.get('address'),
+ 'सेवा: '+d.get('service'),
+ 'कार्यक्रम का समय: '+(d.get('time')||'नहीं बताया'),
+ 'अन्य जानकारी: '+(d.get('details')||'नहीं दी गई'),
+ '',
+ 'कृपया ग्राहक से संपर्क करके तारीख और बुकिंग की उपलब्धता की पुष्टि करें।'
+ ].join('\n');
+ window.location.href='mailto:ysawan05@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
 </body></html>
